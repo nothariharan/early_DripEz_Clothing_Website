@@ -1,0 +1,318 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+
+}
+
+.navbar_links{
+    display: flex;
+    list-style: none;
+    padding: 20px;
+    column-gap: 20px;
+}
+
+.navbar_links a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.navbar_links a:hover{
+    color: #2b3dff;
+    transform: scale(1.1);
+}
+.navbar_menu_toggle{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    
+}
+.navbar_menu_toggle:hover{
+    color: #2b3dff;
+    transform: scale(1.1);
+}
+
+@media screen and (max-width: 768px){
+    .navbar_menu_toggle{
+        display: flex;
+    }
+    .navbar_links{
+        display: none;
+    }
+    .headimage{
+        display: none;
+    }
+    .servicecontainer2{
+        flex-direction: column;
+    }
+
+}
+
+.sidenav{
+    background-color: black;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -60%;
+    padding: 20px;
+    color: white;
+    transition: 1s;
+}
+
+
+.snavbar_link{
+    margin: 30px;
+
+}
+.snavbar_link a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+.sidenav a:hover{
+    color: #2b3dff;
+    transform: scale(1.1);
+}
+.sidenavbar_close:hover{
+    color: #2b3dff;
+    cursor: pointer;
+}
+    
+.header{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 50px;
+}
+.headerbutton{
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-right: 10px;
+    background-color: #2b3dff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.services{
+    padding: 20px;
+}
+.servicecontainer1{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+    align-items: center;
+
+}
+
+.servicecontainer2{
+    margin: 10px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.servicecontainer2 div{
+    width: 300px;
+    height: 100px;
+    border-radius: 5px;
+    background-color: aliceblue;
+    margin-top: 20px;
+    padding: 10px;
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+
+.new_arrival{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+.new_arrival_container{
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+    padding: 10px;
+    width: 300px;
+    height: 400px;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.arrivalbutton{
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-right: 10px;
+    background-color: #2b3dff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+}
+.arrivalbutton:hover{
+    background-color: white;
+    color: #2b3dff;
+    border: 1px solid #2b3dff;
+    transform: scale(1.1);
+}
+.latest_arrivals{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+.news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+
+}
+.newsbutton{
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-right: 10px;
+    background-color: #2b3dff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.newsbox{
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-right: 10px;
+    border: solid 1px lightgrey;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.product_section{
+    margin-top: 20px;
+    }
+
+.product_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); /* 4 per row (if screen is wide enough) */
+    gap: 20px;
+    padding: 20px;
+}
+
+.product_search{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin: auto;
+    align-items: center;
+    padding: 10px;
+    border: solid black 1px;
+    border-radius: 5px;
+}
+
+.product_search input{
+    border: none;
+    outline: none;
+    background-color: transparent;
+    width: 100%;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.product {
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px;
+    display: flex;
+    flex-direction: column; /* stack image, name, button */
+    align-items: center;
+}
+
+.contact_section {
+    width: 50%;
+    margin: 50px auto;
+    background: #1b1f29; /* dark background */
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.contact_section h1 {
+    text-align: left;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.contact_form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact_form label {
+    margin: 10px 0 5px;
+    font-weight: 500;
+}
+
+.contact_form input,
+.contact_form textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    background: #fff;
+    color: #333;
+    resize: none;
+}
+
+.contact_button {
+    padding: 12px;
+    background: #2b3dff; /* red button */
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
